@@ -41,7 +41,7 @@ const AdvertListItem = ({ anuncio }: { anuncio: Anuncio }) => {
         <Row>
           <Col sm={12} md={2}>
             <Img
-              src={`${AWS_S3_BUCKET_URL}${anuncio.imagen}`}
+              src={`${AWS_S3_BUCKET_URL}${anuncio.image}`}
               alt={sanitizeInput(anuncio.name)}
               crossOrigin="anonymous"
             />

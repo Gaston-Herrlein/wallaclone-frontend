@@ -1,7 +1,7 @@
 export interface Anuncio {
   _id: string;
   name: string;
-  imagen: string;
+  image: string;
   description: string;
   price: number;
   typeAdvert: 'venta' | 'búsqueda';
